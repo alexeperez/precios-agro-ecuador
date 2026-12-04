@@ -1,21 +1,21 @@
 {
- "generado": "2026-12-03",
- "ultima_fecha": "2026-12-03",
+ "generado": "2026-12-04",
+ "ultima_fecha": "2026-12-04",
  "fuente": "SIPA - Ministerio de Agricultura y Ganadería del Ecuador",
  "productos": [
   {
    "id": "82",
    "nombre": "Maíz Suave Choclo",
    "categoria": "CEREALES, Y DERIVADOS",
-   "registros": 6462,
-   "ultima_fecha": "2026-11-27"
+   "registros": 6466,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "274",
    "nombre": "Aguacate Fuerte",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4800,
-   "ultima_fecha": "2026-12-01"
+   "registros": 4803,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "661",
@@ -35,15 +35,15 @@
    "id": "227",
    "nombre": "Banano (Guineo)",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3399,
-   "ultima_fecha": "2026-12-01"
+   "registros": 3400,
+   "ultima_fecha": "2026-12-03"
   },
   {
    "id": "248",
    "nombre": "Frutilla",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4955,
-   "ultima_fecha": "2026-12-03"
+   "registros": 4962,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "278",
@@ -63,15 +63,15 @@
    "id": "235",
    "nombre": "Limón Sutil",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6281,
-   "ultima_fecha": "2026-12-03"
+   "registros": 6287,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "236",
    "nombre": "Mandarina de la Costa",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 1849,
-   "ultima_fecha": "2026-12-01"
+   "registros": 1851,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "237",
@@ -84,7 +84,7 @@
    "id": "243",
    "nombre": "Manzana Importada",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4403,
+   "registros": 4404,
    "ultima_fecha": "2026-12-03"
   },
   {
@@ -98,22 +98,22 @@
    "id": "264",
    "nombre": "Melón",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4486,
+   "registros": 4487,
    "ultima_fecha": "2026-12-03"
   },
   {
    "id": "251",
    "nombre": "Mora de Castilla",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4197,
-   "ultima_fecha": "2026-12-02"
+   "registros": 4199,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "239",
    "nombre": "Naranja",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3499,
-   "ultima_fecha": "2026-12-03"
+   "registros": 3503,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "266",
@@ -154,64 +154,64 @@
    "id": "268",
    "nombre": "Papaya Nacional",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 1637,
-   "ultima_fecha": "2026-12-03"
+   "registros": 1638,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "270",
    "nombre": "Piña",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3495,
-   "ultima_fecha": "2026-12-01"
+   "registros": 3496,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "229",
    "nombre": "Plátano Barraganete Maduro",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 2793,
-   "ultima_fecha": "2026-12-03"
+   "registros": 2795,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "230",
    "nombre": "Plátano Barraganete Verde",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3374,
-   "ultima_fecha": "2026-12-03"
+   "registros": 3376,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "231",
    "nombre": "Plátano Dominico Maduro",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 2600,
-   "ultima_fecha": "2026-12-03"
+   "registros": 2602,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "232",
    "nombre": "Plátano Dominico Verde",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3364,
-   "ultima_fecha": "2026-12-03"
+   "registros": 3366,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "271",
    "nombre": "Sandía Nacional",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3942,
-   "ultima_fecha": "2026-12-03"
+   "registros": 3946,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "480",
    "nombre": "Sandía Peruana",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 767,
-   "ultima_fecha": "2026-12-03"
+   "registros": 768,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "283",
    "nombre": "Tomate de Árbol",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6032,
-   "ultima_fecha": "2026-12-01"
+   "registros": 6033,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "253",
@@ -238,35 +238,35 @@
    "id": "132",
    "nombre": "Ajo Bulbo Seco",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4430,
-   "ultima_fecha": "2026-12-01"
+   "registros": 4433,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "138",
    "nombre": "Brócoli",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4744,
-   "ultima_fecha": "2026-12-02"
+   "registros": 4750,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "133",
    "nombre": "Cebolla Blanca en Rama",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6295,
-   "ultima_fecha": "2026-12-03"
+   "registros": 6299,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "444",
    "nombre": "Cebolla Colorada Nacional Húmeda",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 3160,
-   "ultima_fecha": "2026-12-03"
+   "registros": 3161,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "134",
    "nombre": "Cebolla Colorada Nacional Seca",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 3958,
+   "registros": 3961,
    "ultima_fecha": "2026-12-03"
   },
   {
@@ -287,36 +287,36 @@
    "id": "144",
    "nombre": "Col",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6824,
-   "ultima_fecha": "2026-12-03"
+   "registros": 6830,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "149",
    "nombre": "Lechuga",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 5897,
-   "ultima_fecha": "2026-12-03"
+   "registros": 5902,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "125",
    "nombre": "Pepinillo Pepino",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 5584,
-   "ultima_fecha": "2026-12-03"
+   "registros": 5587,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "126",
    "nombre": "Pimiento",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6512,
-   "ultima_fecha": "2026-12-03"
+   "registros": 6516,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "154",
    "nombre": "Remolacha",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4491,
-   "ultima_fecha": "2026-12-03"
+   "registros": 4495,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "153",
@@ -329,15 +329,15 @@
    "id": "130",
    "nombre": "Tomate Riñón de Invernadero",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 7380,
-   "ultima_fecha": "2026-12-03"
+   "registros": 7389,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "155",
    "nombre": "Zanahoria Amarilla",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 8368,
-   "ultima_fecha": "2026-12-01"
+   "registros": 8372,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "100",
@@ -350,8 +350,8 @@
    "id": "606",
    "nombre": "Arveja Tierna en Vaina-Quantum",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 5255,
-   "ultima_fecha": "2026-12-03"
+   "registros": 5258,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "637",
@@ -378,14 +378,14 @@
    "id": "449",
    "nombre": "Fréjol Tierno en Vaina Cargabello",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 3122,
+   "registros": 3124,
    "ultima_fecha": "2026-12-03"
   },
   {
    "id": "535",
    "nombre": "Fréjol en Vaina - Gema",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 3440,
+   "registros": 3441,
    "ultima_fecha": "2026-12-03"
   },
   {
@@ -399,8 +399,8 @@
    "id": "180",
    "nombre": "Melloco Amarillo",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 442,
-   "ultima_fecha": "2026-11-27"
+   "registros": 443,
+   "ultima_fecha": "2026-12-03"
   },
   {
    "id": "181",
@@ -455,8 +455,8 @@
    "id": "164",
    "nombre": "Papa Leona Blanca o Cecilia",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 1385,
-   "ultima_fecha": "2026-11-26"
+   "registros": 1386,
+   "ultima_fecha": "2026-12-03"
   },
   {
    "id": "636",
@@ -476,8 +476,8 @@
    "id": "176",
    "nombre": "Papa Súper Chola",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 7506,
-   "ultima_fecha": "2026-12-02"
+   "registros": 7508,
+   "ultima_fecha": "2026-12-04"
   },
   {
    "id": "177",
