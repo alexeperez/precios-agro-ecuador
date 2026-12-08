@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-06",
- "ultima_fecha": "2026-12-04",
+ "generado": "2026-12-08",
+ "ultima_fecha": "2026-12-07",
  "fuente": "SIPA - Ministerio de Agricultura y Ganadería del Ecuador",
  "productos": [
   {
    "id": "82",
    "nombre": "Maíz Suave Choclo",
    "categoria": "CEREALES, Y DERIVADOS",
-   "registros": 6467,
-   "ultima_fecha": "2026-12-04"
+   "registros": 6468,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "274",
@@ -42,8 +42,8 @@
    "id": "248",
    "nombre": "Frutilla",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4962,
-   "ultima_fecha": "2026-12-04"
+   "registros": 4963,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "278",
@@ -63,15 +63,15 @@
    "id": "235",
    "nombre": "Limón Sutil",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6289,
-   "ultima_fecha": "2026-12-04"
+   "registros": 6291,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "236",
    "nombre": "Mandarina de la Costa",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 1851,
-   "ultima_fecha": "2026-12-04"
+   "registros": 1853,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "237",
@@ -112,15 +112,15 @@
    "id": "239",
    "nombre": "Naranja",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3504,
-   "ultima_fecha": "2026-12-04"
+   "registros": 3506,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "266",
    "nombre": "Naranjilla Híbrida",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 5487,
-   "ultima_fecha": "2026-12-04"
+   "registros": 5489,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "533",
@@ -196,8 +196,8 @@
    "id": "271",
    "nombre": "Sandía Nacional",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3946,
-   "ultima_fecha": "2026-12-04"
+   "registros": 3947,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "480",
@@ -245,8 +245,8 @@
    "id": "138",
    "nombre": "Brócoli",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4753,
-   "ultima_fecha": "2026-12-04"
+   "registros": 4755,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "133",
@@ -273,8 +273,8 @@
    "id": "445",
    "nombre": "Cebolla Colorada Peruana Seca",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 2923,
-   "ultima_fecha": "2026-12-04"
+   "registros": 2924,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "135",
@@ -287,8 +287,8 @@
    "id": "144",
    "nombre": "Col",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6833,
-   "ultima_fecha": "2026-12-04"
+   "registros": 6835,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "149",
@@ -301,8 +301,8 @@
    "id": "125",
    "nombre": "Pepinillo Pepino",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 5587,
-   "ultima_fecha": "2026-12-04"
+   "registros": 5588,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "126",
@@ -315,15 +315,15 @@
    "id": "154",
    "nombre": "Remolacha",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4498,
-   "ultima_fecha": "2026-12-04"
+   "registros": 4500,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "153",
    "nombre": "Rábano",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 20,
-   "ultima_fecha": "2026-12-04"
+   "registros": 21,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "130",
@@ -350,8 +350,8 @@
    "id": "606",
    "nombre": "Arveja Tierna en Vaina-Quantum",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 5260,
-   "ultima_fecha": "2026-12-04"
+   "registros": 5261,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "637",
@@ -462,15 +462,15 @@
    "id": "636",
    "nombre": "Papa Puzda",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 820,
-   "ultima_fecha": "2026-12-04"
+   "registros": 821,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "171",
    "nombre": "Papa Rosita",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 1468,
-   "ultima_fecha": "2026-12-04"
+   "registros": 1469,
+   "ultima_fecha": "2026-12-07"
   },
   {
    "id": "176",
@@ -490,8 +490,8 @@
    "id": "186",
    "nombre": "Yuca",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 4775,
-   "ultima_fecha": "2026-12-04"
+   "registros": 4776,
+   "ultima_fecha": "2026-12-07"
   }
  ],
  "mercados": [
