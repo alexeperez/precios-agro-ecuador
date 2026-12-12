@@ -1,21 +1,21 @@
 {
- "generado": "2026-12-11",
- "ultima_fecha": "2026-12-10",
+ "generado": "2026-12-12",
+ "ultima_fecha": "2026-12-11",
  "fuente": "SIPA - Ministerio de Agricultura y Ganadería del Ecuador",
  "productos": [
   {
    "id": "82",
    "nombre": "Maíz Suave Choclo",
    "categoria": "CEREALES, Y DERIVADOS",
-   "registros": 6472,
-   "ultima_fecha": "2026-12-10"
+   "registros": 6474,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "274",
    "nombre": "Aguacate Fuerte",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4806,
-   "ultima_fecha": "2026-12-08"
+   "registros": 4810,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "661",
@@ -42,8 +42,8 @@
    "id": "248",
    "nombre": "Frutilla",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4967,
-   "ultima_fecha": "2026-12-10"
+   "registros": 4968,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "278",
@@ -63,15 +63,15 @@
    "id": "235",
    "nombre": "Limón Sutil",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6299,
-   "ultima_fecha": "2026-12-10"
+   "registros": 6305,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "236",
    "nombre": "Mandarina de la Costa",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 1853,
-   "ultima_fecha": "2026-12-07"
+   "registros": 1854,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "237",
@@ -105,22 +105,22 @@
    "id": "251",
    "nombre": "Mora de Castilla",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4200,
-   "ultima_fecha": "2026-12-10"
+   "registros": 4201,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "239",
    "nombre": "Naranja",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3513,
-   "ultima_fecha": "2026-12-10"
+   "registros": 3516,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "266",
    "nombre": "Naranjilla Híbrida",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 5493,
-   "ultima_fecha": "2026-12-10"
+   "registros": 5495,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "533",
@@ -168,50 +168,50 @@
    "id": "229",
    "nombre": "Plátano Barraganete Maduro",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 2799,
-   "ultima_fecha": "2026-12-10"
+   "registros": 2800,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "230",
    "nombre": "Plátano Barraganete Verde",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3380,
-   "ultima_fecha": "2026-12-10"
+   "registros": 3381,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "231",
    "nombre": "Plátano Dominico Maduro",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 2606,
-   "ultima_fecha": "2026-12-10"
+   "registros": 2608,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "232",
    "nombre": "Plátano Dominico Verde",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3370,
-   "ultima_fecha": "2026-12-10"
+   "registros": 3372,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "271",
    "nombre": "Sandía Nacional",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3953,
-   "ultima_fecha": "2026-12-10"
+   "registros": 3957,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "480",
    "nombre": "Sandía Peruana",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 771,
-   "ultima_fecha": "2026-12-10"
+   "registros": 772,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "283",
    "nombre": "Tomate de Árbol",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6035,
-   "ultima_fecha": "2026-12-10"
+   "registros": 6036,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "253",
@@ -238,22 +238,22 @@
    "id": "132",
    "nombre": "Ajo Bulbo Seco",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4435,
-   "ultima_fecha": "2026-12-10"
+   "registros": 4437,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "138",
    "nombre": "Brócoli",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4762,
-   "ultima_fecha": "2026-12-10"
+   "registros": 4766,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "133",
    "nombre": "Cebolla Blanca en Rama",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6303,
-   "ultima_fecha": "2026-12-10"
+   "registros": 6305,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "444",
@@ -273,8 +273,8 @@
    "id": "445",
    "nombre": "Cebolla Colorada Peruana Seca",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 2927,
-   "ultima_fecha": "2026-12-09"
+   "registros": 2928,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "135",
@@ -287,57 +287,57 @@
    "id": "144",
    "nombre": "Col",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6847,
-   "ultima_fecha": "2026-12-10"
+   "registros": 6854,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "149",
    "nombre": "Lechuga",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 5908,
-   "ultima_fecha": "2026-12-10"
+   "registros": 5909,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "125",
    "nombre": "Pepinillo Pepino",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 5591,
-   "ultima_fecha": "2026-12-10"
+   "registros": 5593,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "126",
    "nombre": "Pimiento",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6520,
-   "ultima_fecha": "2026-12-10"
+   "registros": 6521,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "154",
    "nombre": "Remolacha",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4507,
-   "ultima_fecha": "2026-12-10"
+   "registros": 4512,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "153",
    "nombre": "Rábano",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 22,
-   "ultima_fecha": "2026-12-09"
+   "registros": 23,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "130",
    "nombre": "Tomate Riñón de Invernadero",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 7396,
-   "ultima_fecha": "2026-12-10"
+   "registros": 7400,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "155",
    "nombre": "Zanahoria Amarilla",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 8375,
-   "ultima_fecha": "2026-12-10"
+   "registros": 8378,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "100",
@@ -350,8 +350,8 @@
    "id": "606",
    "nombre": "Arveja Tierna en Vaina-Quantum",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 5267,
-   "ultima_fecha": "2026-12-10"
+   "registros": 5269,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "637",
@@ -378,8 +378,8 @@
    "id": "449",
    "nombre": "Fréjol Tierno en Vaina Cargabello",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 3127,
-   "ultima_fecha": "2026-12-10"
+   "registros": 3128,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "535",
@@ -392,8 +392,8 @@
    "id": "112",
    "nombre": "Haba Tierna en Vaina",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 7101,
-   "ultima_fecha": "2026-11-17"
+   "registros": 7102,
+   "ultima_fecha": "2026-12-11"
   },
   {
    "id": "180",
@@ -490,8 +490,8 @@
    "id": "186",
    "nombre": "Yuca",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 4780,
-   "ultima_fecha": "2026-12-10"
+   "registros": 4782,
+   "ultima_fecha": "2026-12-11"
   }
  ],
  "mercados": [
