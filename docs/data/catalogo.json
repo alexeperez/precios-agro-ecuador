@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13",
+ "generado": "2026-12-14",
  "ultima_fecha": "2026-12-11",
  "fuente": "SIPA - Ministerio de Agricultura y Ganadería del Ecuador",
  "productos": [
@@ -308,7 +308,7 @@
    "id": "126",
    "nombre": "Pimiento",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6521,
+   "registros": 6522,
    "ultima_fecha": "2026-12-11"
   },
   {
@@ -329,7 +329,7 @@
    "id": "130",
    "nombre": "Tomate Riñón de Invernadero",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 7400,
+   "registros": 7401,
    "ultima_fecha": "2026-12-11"
   },
   {
