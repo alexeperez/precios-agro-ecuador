@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16",
- "ultima_fecha": "2026-12-16",
+ "generado": "2026-12-17",
+ "ultima_fecha": "2026-12-17",
  "fuente": "SIPA - Ministerio de Agricultura y Ganadería del Ecuador",
  "productos": [
   {
@@ -35,8 +35,8 @@
    "id": "227",
    "nombre": "Banano (Guineo)",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3400,
-   "ultima_fecha": "2026-12-03"
+   "registros": 3401,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "248",
@@ -63,8 +63,8 @@
    "id": "235",
    "nombre": "Limón Sutil",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6312,
-   "ultima_fecha": "2026-12-16"
+   "registros": 6315,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "236",
@@ -98,8 +98,8 @@
    "id": "264",
    "nombre": "Melón",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4495,
-   "ultima_fecha": "2026-12-15"
+   "registros": 4497,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "251",
@@ -112,8 +112,8 @@
    "id": "239",
    "nombre": "Naranja",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3521,
-   "ultima_fecha": "2026-12-16"
+   "registros": 3524,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "266",
@@ -154,8 +154,8 @@
    "id": "268",
    "nombre": "Papaya Nacional",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 1638,
-   "ultima_fecha": "2026-12-04"
+   "registros": 1639,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "270",
@@ -168,29 +168,29 @@
    "id": "229",
    "nombre": "Plátano Barraganete Maduro",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 2802,
-   "ultima_fecha": "2026-12-15"
+   "registros": 2804,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "230",
    "nombre": "Plátano Barraganete Verde",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3383,
-   "ultima_fecha": "2026-12-15"
+   "registros": 3385,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "231",
    "nombre": "Plátano Dominico Maduro",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 2610,
-   "ultima_fecha": "2026-12-15"
+   "registros": 2612,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "232",
    "nombre": "Plátano Dominico Verde",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3374,
-   "ultima_fecha": "2026-12-15"
+   "registros": 3376,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "271",
@@ -217,14 +217,14 @@
    "id": "253",
    "nombre": "Uva Negra",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 1705,
-   "ultima_fecha": "2026-12-09"
+   "registros": 1706,
+   "ultima_fecha": "2026-12-16"
   },
   {
    "id": "453",
    "nombre": "Uva Rosada - Perú",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 1896,
+   "registros": 1897,
    "ultima_fecha": "2026-12-16"
   },
   {
@@ -252,8 +252,8 @@
    "id": "133",
    "nombre": "Cebolla Blanca en Rama",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6306,
-   "ultima_fecha": "2026-12-15"
+   "registros": 6308,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "444",
@@ -287,29 +287,29 @@
    "id": "144",
    "nombre": "Col",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6864,
-   "ultima_fecha": "2026-12-16"
+   "registros": 6866,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "149",
    "nombre": "Lechuga",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 5911,
-   "ultima_fecha": "2026-12-15"
+   "registros": 5913,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "125",
    "nombre": "Pepinillo Pepino",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 5596,
-   "ultima_fecha": "2026-12-15"
+   "registros": 5597,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "126",
    "nombre": "Pimiento",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6524,
-   "ultima_fecha": "2026-12-15"
+   "registros": 6526,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "154",
@@ -329,8 +329,8 @@
    "id": "130",
    "nombre": "Tomate Riñón de Invernadero",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 7406,
-   "ultima_fecha": "2026-12-15"
+   "registros": 7408,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "155",
@@ -476,15 +476,15 @@
    "id": "176",
    "nombre": "Papa Súper Chola",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 7509,
-   "ultima_fecha": "2026-12-04"
+   "registros": 7510,
+   "ultima_fecha": "2026-12-17"
   },
   {
    "id": "177",
    "nombre": "Papa Única",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 3943,
-   "ultima_fecha": "2026-10-29"
+   "registros": 3944,
+   "ultima_fecha": "2026-12-15"
   },
   {
    "id": "186",
