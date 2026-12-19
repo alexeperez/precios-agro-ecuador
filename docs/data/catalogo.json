@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18",
+ "generado": "2026-12-19",
  "ultima_fecha": "2026-12-18",
  "fuente": "SIPA - Ministerio de Agricultura y Ganadería del Ecuador",
  "productos": [
@@ -91,8 +91,8 @@
    "id": "263",
    "nombre": "Maracuyá",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6588,
-   "ultima_fecha": "2026-12-04"
+   "registros": 6589,
+   "ultima_fecha": "2026-12-18"
   },
   {
    "id": "264",
@@ -112,15 +112,15 @@
    "id": "239",
    "nombre": "Naranja",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3527,
+   "registros": 3528,
    "ultima_fecha": "2026-12-18"
   },
   {
    "id": "266",
    "nombre": "Naranjilla Híbrida",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 5501,
-   "ultima_fecha": "2026-12-17"
+   "registros": 5502,
+   "ultima_fecha": "2026-12-18"
   },
   {
    "id": "533",
@@ -245,7 +245,7 @@
    "id": "138",
    "nombre": "Brócoli",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4777,
+   "registros": 4778,
    "ultima_fecha": "2026-12-18"
   },
   {
@@ -273,8 +273,8 @@
    "id": "445",
    "nombre": "Cebolla Colorada Peruana Seca",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 2930,
-   "ultima_fecha": "2026-12-16"
+   "registros": 2931,
+   "ultima_fecha": "2026-12-18"
   },
   {
    "id": "135",
@@ -287,7 +287,7 @@
    "id": "144",
    "nombre": "Col",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6874,
+   "registros": 6875,
    "ultima_fecha": "2026-12-18"
   },
   {
@@ -308,22 +308,22 @@
    "id": "126",
    "nombre": "Pimiento",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6530,
+   "registros": 6531,
    "ultima_fecha": "2026-12-18"
   },
   {
    "id": "154",
    "nombre": "Remolacha",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4524,
+   "registros": 4525,
    "ultima_fecha": "2026-12-18"
   },
   {
    "id": "153",
    "nombre": "Rábano",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 25,
-   "ultima_fecha": "2026-12-16"
+   "registros": 26,
+   "ultima_fecha": "2026-12-18"
   },
   {
    "id": "130",
@@ -490,7 +490,7 @@
    "id": "186",
    "nombre": "Yuca",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 4787,
+   "registros": 4788,
    "ultima_fecha": "2026-12-18"
   }
  ],
