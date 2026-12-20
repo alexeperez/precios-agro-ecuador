@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19",
+ "generado": "2026-12-20",
  "ultima_fecha": "2026-12-18",
  "fuente": "SIPA - Ministerio de Agricultura y Ganadería del Ecuador",
  "productos": [
@@ -7,7 +7,7 @@
    "id": "82",
    "nombre": "Maíz Suave Choclo",
    "categoria": "CEREALES, Y DERIVADOS",
-   "registros": 6480,
+   "registros": 6481,
    "ultima_fecha": "2026-12-18"
   },
   {
@@ -42,7 +42,7 @@
    "id": "248",
    "nombre": "Frutilla",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4974,
+   "registros": 4975,
    "ultima_fecha": "2026-12-18"
   },
   {
@@ -63,7 +63,7 @@
    "id": "235",
    "nombre": "Limón Sutil",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6321,
+   "registros": 6322,
    "ultima_fecha": "2026-12-18"
   },
   {
@@ -119,7 +119,7 @@
    "id": "266",
    "nombre": "Naranjilla Híbrida",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 5502,
+   "registros": 5503,
    "ultima_fecha": "2026-12-18"
   },
   {
@@ -224,8 +224,8 @@
    "id": "453",
    "nombre": "Uva Rosada - Perú",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 1897,
-   "ultima_fecha": "2026-12-16"
+   "registros": 1898,
+   "ultima_fecha": "2026-12-18"
   },
   {
    "id": "254",
@@ -245,7 +245,7 @@
    "id": "138",
    "nombre": "Brócoli",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4778,
+   "registros": 4779,
    "ultima_fecha": "2026-12-18"
   },
   {
@@ -273,7 +273,7 @@
    "id": "445",
    "nombre": "Cebolla Colorada Peruana Seca",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 2931,
+   "registros": 2932,
    "ultima_fecha": "2026-12-18"
   },
   {
@@ -287,7 +287,7 @@
    "id": "144",
    "nombre": "Col",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6875,
+   "registros": 6876,
    "ultima_fecha": "2026-12-18"
   },
   {
@@ -315,7 +315,7 @@
    "id": "154",
    "nombre": "Remolacha",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4525,
+   "registros": 4526,
    "ultima_fecha": "2026-12-18"
   },
   {
@@ -350,7 +350,7 @@
    "id": "606",
    "nombre": "Arveja Tierna en Vaina-Quantum",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 5276,
+   "registros": 5277,
    "ultima_fecha": "2026-12-18"
   },
   {
