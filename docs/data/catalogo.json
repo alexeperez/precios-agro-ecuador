@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-22",
- "ultima_fecha": "2026-12-22",
+ "generado": "2026-12-23",
+ "ultima_fecha": "2026-12-23",
  "fuente": "SIPA - Ministerio de Agricultura y Ganadería del Ecuador",
  "productos": [
   {
    "id": "82",
    "nombre": "Maíz Suave Choclo",
    "categoria": "CEREALES, Y DERIVADOS",
-   "registros": 6482,
-   "ultima_fecha": "2026-12-21"
+   "registros": 6483,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "274",
@@ -42,8 +42,8 @@
    "id": "248",
    "nombre": "Frutilla",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4980,
-   "ultima_fecha": "2026-12-22"
+   "registros": 4981,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "278",
@@ -63,8 +63,8 @@
    "id": "235",
    "nombre": "Limón Sutil",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6327,
-   "ultima_fecha": "2026-12-22"
+   "registros": 6328,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "236",
@@ -119,8 +119,8 @@
    "id": "266",
    "nombre": "Naranjilla Híbrida",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 5506,
-   "ultima_fecha": "2026-12-22"
+   "registros": 5507,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "533",
@@ -224,8 +224,8 @@
    "id": "453",
    "nombre": "Uva Rosada - Perú",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 1899,
-   "ultima_fecha": "2026-12-21"
+   "registros": 1900,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "254",
@@ -245,8 +245,8 @@
    "id": "138",
    "nombre": "Brócoli",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4785,
-   "ultima_fecha": "2026-12-22"
+   "registros": 4786,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "133",
@@ -273,8 +273,8 @@
    "id": "445",
    "nombre": "Cebolla Colorada Peruana Seca",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 2934,
-   "ultima_fecha": "2026-12-21"
+   "registros": 2935,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "135",
@@ -287,8 +287,8 @@
    "id": "144",
    "nombre": "Col",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6884,
-   "ultima_fecha": "2026-12-22"
+   "registros": 6885,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "139",
@@ -322,8 +322,8 @@
    "id": "154",
    "nombre": "Remolacha",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4531,
-   "ultima_fecha": "2026-12-22"
+   "registros": 4532,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "153",
@@ -357,8 +357,8 @@
    "id": "606",
    "nombre": "Arveja Tierna en Vaina-Quantum",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 5280,
-   "ultima_fecha": "2026-12-22"
+   "registros": 5281,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "637",
@@ -385,8 +385,8 @@
    "id": "449",
    "nombre": "Fréjol Tierno en Vaina Cargabello",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 3134,
-   "ultima_fecha": "2026-12-22"
+   "registros": 3135,
+   "ultima_fecha": "2026-12-23"
   },
   {
    "id": "535",
