@@ -1,21 +1,21 @@
 {
- "generado": "2026-12-27",
- "ultima_fecha": "2026-12-24",
+ "generado": "2026-12-29",
+ "ultima_fecha": "2026-12-28",
  "fuente": "SIPA - Ministerio de Agricultura y Ganadería del Ecuador",
  "productos": [
   {
    "id": "82",
    "nombre": "Maíz Suave Choclo",
    "categoria": "CEREALES, Y DERIVADOS",
-   "registros": 6484,
+   "registros": 6485,
    "ultima_fecha": "2026-12-24"
   },
   {
    "id": "274",
    "nombre": "Aguacate Fuerte",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4820,
-   "ultima_fecha": "2026-12-22"
+   "registros": 4821,
+   "ultima_fecha": "2026-12-24"
   },
   {
    "id": "661",
@@ -35,14 +35,14 @@
    "id": "227",
    "nombre": "Banano (Guineo)",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3401,
-   "ultima_fecha": "2026-12-17"
+   "registros": 3403,
+   "ultima_fecha": "2026-12-24"
   },
   {
    "id": "248",
    "nombre": "Frutilla",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4982,
+   "registros": 4983,
    "ultima_fecha": "2026-12-24"
   },
   {
@@ -63,8 +63,8 @@
    "id": "235",
    "nombre": "Limón Sutil",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6329,
-   "ultima_fecha": "2026-12-24"
+   "registros": 6333,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "236",
@@ -84,21 +84,21 @@
    "id": "243",
    "nombre": "Manzana Importada",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4411,
+   "registros": 4412,
    "ultima_fecha": "2026-12-24"
   },
   {
    "id": "263",
    "nombre": "Maracuyá",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 6591,
-   "ultima_fecha": "2026-12-23"
+   "registros": 6592,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "264",
    "nombre": "Melón",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 4500,
+   "registros": 4502,
    "ultima_fecha": "2026-12-24"
   },
   {
@@ -112,15 +112,15 @@
    "id": "239",
    "nombre": "Naranja",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3534,
-   "ultima_fecha": "2026-12-24"
+   "registros": 3538,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "266",
    "nombre": "Naranjilla Híbrida",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 5509,
-   "ultima_fecha": "2026-12-24"
+   "registros": 5510,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "533",
@@ -175,7 +175,7 @@
    "id": "230",
    "nombre": "Plátano Barraganete Verde",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3393,
+   "registros": 3394,
    "ultima_fecha": "2026-12-24"
   },
   {
@@ -196,8 +196,8 @@
    "id": "271",
    "nombre": "Sandía Nacional",
    "categoria": "FRUTAS FRESCAS",
-   "registros": 3969,
-   "ultima_fecha": "2026-12-24"
+   "registros": 3971,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "480",
@@ -238,22 +238,22 @@
    "id": "132",
    "nombre": "Ajo Bulbo Seco",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4442,
-   "ultima_fecha": "2026-12-22"
+   "registros": 4443,
+   "ultima_fecha": "2026-12-24"
   },
   {
    "id": "138",
    "nombre": "Brócoli",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4788,
-   "ultima_fecha": "2026-12-24"
+   "registros": 4790,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "133",
    "nombre": "Cebolla Blanca en Rama",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6313,
-   "ultima_fecha": "2026-12-23"
+   "registros": 6314,
+   "ultima_fecha": "2026-12-24"
   },
   {
    "id": "444",
@@ -287,29 +287,29 @@
    "id": "144",
    "nombre": "Col",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 6889,
-   "ultima_fecha": "2026-12-24"
+   "registros": 6891,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "139",
    "nombre": "Coliflor",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 2,
-   "ultima_fecha": "2026-12-23"
+   "registros": 3,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "149",
    "nombre": "Lechuga",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 5921,
+   "registros": 5922,
    "ultima_fecha": "2026-12-24"
   },
   {
    "id": "125",
    "nombre": "Pepinillo Pepino",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 5604,
-   "ultima_fecha": "2026-12-24"
+   "registros": 5605,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "126",
@@ -322,15 +322,15 @@
    "id": "154",
    "nombre": "Remolacha",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 4534,
-   "ultima_fecha": "2026-12-24"
+   "registros": 4536,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "153",
    "nombre": "Rábano",
    "categoria": "HORTALIZAS - PRODUCTO FRESCO",
-   "registros": 28,
-   "ultima_fecha": "2026-12-23"
+   "registros": 29,
+   "ultima_fecha": "2026-12-28"
   },
   {
    "id": "130",
@@ -392,7 +392,7 @@
    "id": "535",
    "nombre": "Fréjol en Vaina - Gema",
    "categoria": "LEGUMINOSAS DE GRANO",
-   "registros": 3459,
+   "registros": 3460,
    "ultima_fecha": "2026-12-24"
   },
   {
@@ -497,8 +497,8 @@
    "id": "186",
    "nombre": "Yuca",
    "categoria": "TUBÉRCULOS Y RAÍCES",
-   "registros": 4793,
-   "ultima_fecha": "2026-12-24"
+   "registros": 4794,
+   "ultima_fecha": "2026-12-28"
   }
  ],
  "mercados": [
